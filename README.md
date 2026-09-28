@@ -1,6 +1,7 @@
 ## Software Developer
 
-![stats](https://raw.githubusercontent.com/xalalau/github-stats/master/generated/overview.svg#gh-dark-mode-only)
+![stats1](https://github.com/xalalau/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
+![stats2](https://github.com/xalalau/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
 
 ![Gmod](https://img.shields.io/badge/-GMod-0082fe?logo=goodreads&logoColor=white&style=for-the-badge)
 
