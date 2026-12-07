@@ -113,8 +113,6 @@
 ![Blogger](https://img.shields.io/badge/Blogger-%23FF5722.svg?logo=blogger&logoColor=white&style=for-the-badge)
 ![WordPress](https://img.shields.io/badge/WordPress-%2321759B.svg?logo=wordpress&logoColor=white&style=for-the-badge)
 
-[09/2023] In some of these badges I only have a little experience, like Godot/Java/Alpine Linux, while in others I have a lot of practice, like Python/PHP/JS/Yii/Linux etc. Overall I feel confortable with most of them.
-
 </p></details>
 
 Check out my website ``About Me`` section for more info (if you know Portuguese).
